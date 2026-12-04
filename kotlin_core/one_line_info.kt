@@ -15,7 +15,6 @@ fun main() {
     val scanner = Scanner(System.`in`)
     val userInput = scanner.nextLine()
     val userToken = userInput.split(" ")
-    val firstName = userToken[0]
 
     println("${userToken[0][0]}. ${userToken[1]}, ${userToken[2].toInt()} years old")
 
