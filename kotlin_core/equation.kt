@@ -35,3 +35,33 @@
  *  Sampel Output 3:
  *
  */
+
+import java.util.*
+
+fun isAroot(a: Int, b: Int, c: Int, d: Int, x: Int): Boolean {
+    return a * (x * x * x) + b * (x * x) + c * x + d == 0
+}
+
+fun main() {
+    val scanner = Scanner(System.`in`)
+    val a = scanner.nextInt()
+    val b = scanner.nextInt()
+    val c = scanner.nextInt()
+    val d = scanner.nextInt()
+    val numbers = mutableListOf<Int>()
+
+    for (x in 0..1000) {
+        if (isAroot(a, b, c, d, x)) {
+            numbers.add(x)
+        }
+    }
+
+    numbers.sort()
+    if (numbers.isEmpty()) {
+        println("")
+    } else {
+        for (element in numbers) {
+            println(element)
+        }
+    }
+}
